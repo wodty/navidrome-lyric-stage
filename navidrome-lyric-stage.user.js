@@ -3,7 +3,7 @@
 // ==UserScript==
 // @name         Navidrome Lyric Stage
 // @namespace    https://dsh.local/navidrome
-// @version      1.0.1
+// @version      1.0.2
 // @description  从 Navidrome 当前歌曲内嵌标签读取歌词，显示多行舞台歌词、当前行居中、封面背景与控制面板
 // @author       dsh-agent
 // @grant        none
@@ -147,7 +147,7 @@ var LOG = '[nls]';
       '  top: ' + UI.topGap + 'px;',
       '  bottom: ' + UI.bottomGap + 'px;',
       '  transform: translateX(-50%) translateY(' + (Number(UI.currentOffset) || 0) + 'px);',
-      '  width: min(' + UI.width + 'px, calc(100vw - ' + UI.sideGap * 2 + 'px), ' + textW + 'vw);',
+      '  width: calc(100vw - ' + UI.sideGap * 2 + 'px);',
       '  padding: 12px ' + (UI.sideGap + 14) + 'px;',
       '  box-sizing: border-box;',
       '  display: block;',
@@ -309,7 +309,7 @@ function applyPosition() {
         box.style.top = UI.topGap + 'px';
         box.style.right = 'auto';
         box.style.bottom = UI.bottomGap + 'px';
-        box.style.width = 'min(' + UI.width + 'px, calc(100vw - ' + UI.sideGap * 2 + 'px), ' + Number(UI.textWidthPct || 100) + 'vw)';
+        box.style.width = 'calc(100vw - ' + UI.sideGap * 2 + 'px)';
         box.style.height = 'auto';
         box.style.maxHeight = 'calc(100vh - ' + UI.topGap + 'px - ' + UI.bottomGap + 'px)';
         box.style.transform = 'translateX(-50%) translateY(' + (Number(UI.currentOffset) || 0) + 'px)';
@@ -1184,7 +1184,7 @@ function indexAt(data, time) {
   });
 
   installPanel();
-  log('脚本已启动：Navidrome Lyric Stage 1.0.1');
+  log('脚本已启动：Navidrome Lyric Stage 1.0.2');
   log('解析范围：ID3 USLT/SYLT/TXXX、FLAC Vorbis LYRICS、M4A ©lyr、Ogg/普通文本 LYRICS');
   setInterval(tick, CFG.pollMs);
   setTimeout(tick, 300);
