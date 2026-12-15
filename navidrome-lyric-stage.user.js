@@ -3,10 +3,9 @@
 // ==UserScript==
 // @name         Navidrome Lyric Stage
 // @namespace    https://dsh.local/navidrome
-// @version      1.0.0
+// @version      1.0.1
 // @description  从 Navidrome 当前歌曲内嵌标签读取歌词，显示多行舞台歌词、当前行居中、封面背景与控制面板
 // @author       dsh-agent
-// @match        https://yy.520329.xyz:25846/*
 // @grant        none
 // @run-at       document-idle
 // ==/UserScript==
@@ -1185,7 +1184,7 @@ function indexAt(data, time) {
   });
 
   installPanel();
-  log('脚本已启动：Navidrome Lyric Stage 1.0.0');
+  log('脚本已启动：Navidrome Lyric Stage 1.0.1');
   log('解析范围：ID3 USLT/SYLT/TXXX、FLAC Vorbis LYRICS、M4A ©lyr、Ogg/普通文本 LYRICS');
   setInterval(tick, CFG.pollMs);
   setTimeout(tick, 300);
