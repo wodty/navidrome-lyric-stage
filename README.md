@@ -18,17 +18,19 @@
 2. 打开 Raw 文件：
    https://raw.githubusercontent.com/wodty/navidrome-lyric-stage/main/navidrome-lyric-stage.user.js
 3. 点击“安装”。
-4. 打开你的 Navidrome 页面并播放歌曲。
+4. 脚本默认没有设置 `@match`。请在脚本头部按你的 Navidrome 地址添加一行，例如：
 
-## 当前匹配地址
+   ```js
+   // @match        https://你的域名:端口/*
+   ```
 
-脚本默认匹配：
+5. 打开你的 Navidrome 页面并播放歌曲。
 
-```
-https://yy.520329.xyz:25846/*
-```
+## 匹配地址
 
-如果你不是这个地址，请编辑脚本顶部的 `@match`。
+脚本默认不写死任何 `@match`，避免绑定某个具体域名。
+
+安装后请按你的实际 Navidrome 地址自行添加 `@match`。
 
 ## 功能
 
